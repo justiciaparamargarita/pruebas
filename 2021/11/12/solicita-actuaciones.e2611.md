@@ -9,8 +9,8 @@ adjuntos: "peticiona-actuaciones.pdf"
 hilo: "e2611"
 origen_email: "fuentes/emails/gmail.com/2021-11/solicita-actuaciones.e2611.eml"
 sha256: "de127a20391a68ca2ad4346d94018843f6c132f4612c34cb7af045c015320007"
-comentario: "El mismo escrito (peticiona-actuaciones) se mandó el 12/11/2021 por separado a seis destinos: UIT Sur (e2611, este mail), UIT Este (e2612), Fiscalía PCyF 24 (e2613), Juzgado PCyF 21 (e2614), Juzgado PCyF 26 (e2615) y el Fiscal General Mahiques (e2616). Los otros cinco mails no se guardan; sus .eml están en Watson."
-intenta_probar: "Que el 12/11/2021 el denunciante pidió por escrito las actuaciones a seis organismos: UIT Sur, UIT Este, Fiscalía PCyF 24, Juzgados PCyF 21 y 26 y el Fiscal General."
+intenta_probar: "Que el 12/11/2021 el denunciante pidió por escrito las actuaciones a siete organismos: UIT Norte, UIT Sur, UIT Este, Fiscalía PCyF 24, Juzgados PCyF 21 y 26 y el Fiscal General."
+comentario: "El mismo escrito (peticiona-actuaciones) se mandó el 12/11/2021 por separado a siete destinos: UIT Norte (e2610), UIT Sur (e2611, este mail), UIT Este (e2612), Fiscalía PCyF 24 (e2613), Juzgado PCyF 21 (e2614), Juzgado PCyF 26 (e2615) y el Fiscal General Mahiques (e2616). Los otros seis mails no se guardan; sus .eml están en Watson."
 ---
 
 Ciudad Autónoma de Buenos Aires, 12 de Noviembre 2021
