@@ -283,6 +283,7 @@ Material del denunciante anterior a las denuncias: fotos y capturas de la intern
 - 2021-10-06 [Mail «RESPUESTA SOLICITUD DE ACCESO A INFORMACIÓN PÚBLICA - LEY 104 - EX-2021-28203007- -GCABA-DGSOCAI» · yo → jgagliardone@gcaba.onmicrosoft.com](2021/10/06/respuesta-solicitud-de-acceso-a-informac.e1926.md)
 - 2021-10-06 [Mail «Respuesta Solicitud de Acceso Información Pública (Ley 104) - EX-2021-30064360- -GCABA-MGEYA» · kalbrecht@buenosaires.gob.ar → yo](2021/10/06/respuesta-solicitud-de-acceso-informacio.e1781.md)
 - 2021-10-13 [Mail «Re: DENUNCIA N° 805066» · nhk@justiciaparamargarita.ar → denuncias@](2021/10/13/denuncia-n-805066.e2469.md)
+- 2021-10-16 [Mail «Denuncia UIT Oeste» · nhk@justiciaparamargarita.ar → denuncias@](2021/10/16/denuncia-uit-oeste.e2494.md)
 - 2021-10-21 [Solicitud de audiencia ante el Ministerio de Justicia y Derechos Humanos (TAD)](2021/10/21/if-2021-101073527-apn-dgdyd-mj.md)
 - 2021-10-21 [Mail «RECUSACION o lo que sea» · nhk@justiciaparamargarita.ar → uitoeste@](2021/10/21/recusacion-o-lo-que-sea.e2510.md)
 - 2021-10-22 [Mail «Historia Clínica» · nhk@justiciaparamargarita.ar → denuncias@](2021/10/22/historia-clinica.e2522.md)
